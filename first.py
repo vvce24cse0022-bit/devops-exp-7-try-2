@@ -1,1 +1,1 @@
-print("Jenkins automatically triggered after GitHub push!")
+print("Jenkins automatically  push!")
