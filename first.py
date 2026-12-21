@@ -1,1 +1,1 @@
-print("Hello neo welcome server")
+print("Automatic Jenkins Build Triggered!")
